@@ -1,7 +1,10 @@
 共计17次提问  
-关于进度询问得到的总结：
+原文：  
+[tocursor1.txt](https://github.com/user-attachments/files/21379243/tocursor1.txt)
 
 ---
+
+关于进度询问得到的总结：
 
 ## 一、已完成部分
 
@@ -63,9 +66,6 @@
 - 主流程、全部职业/技能/身份/地点、复杂判定、投票与胜负、主流程与UI集成、测试与优化等。
 
 ---
-
-原文：  
-[tocursor1.txt](https://github.com/user-attachments/files/21379243/tocursor1.txt)
 
 全文：  
 [Detailed response from cursor in progress 1](https://github.com/theorygd/black_blizzard/wiki/Detailed-response-from-cursor-in-progress-1)
