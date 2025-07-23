@@ -71,3 +71,6 @@
 
 原文：  
 [tocursor1.txt](https://github.com/user-attachments/files/21379243/tocursor1.txt)
+
+全文：  
+[Detailed response from cursor in progress 1](https://github.com/theorygd/black_blizzard/wiki/Detailed-response-from-cursor-in-progress-1)
